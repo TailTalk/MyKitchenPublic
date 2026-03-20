@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — My Kitchen</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: #fff;
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+        .effective { font-size: 14px; color: #666; margin-bottom: 40px; }
+        h2 { font-size: 18px; font-weight: 700; margin-top: 36px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; }
+        ul { padding-left: 20px; margin-bottom: 14px; }
+        li { margin-bottom: 6px; }
+        a { color: #007aff; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid #e5e5e5; font-size: 13px; color: #999; }
+        .nav { margin-bottom: 40px; font-size: 14px; }
+        .nav a { color: #007aff; }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="index.html">← My Kitchen Legal</a>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective Date: March 14, 2026</p>
+
+    <p>We at TailTalk LLC ("we," "us," "our") value your privacy. This Privacy Policy explains how we collect, use, and share information when you use My Kitchen ("the App").</p>
+
+    <h2>1. Information We Collect</h2>
+
+    <p><strong>Authentication Data</strong><br>
+    If you choose to sign in, we collect:</p>
+    <ul>
+        <li>Your phone number, used solely for SMS verification via Firebase Authentication.</li>
+        <li>Your Apple ID credential, if you sign in with Apple, processed via Firebase Authentication.</li>
+        <li>A display name you provide, stored in your account profile and household membership records.</li>
+    </ul>
+
+    <p><strong>Content You Create</strong></p>
+    <ul>
+        <li>Recipes, ingredient lists, and recipe-ingredient associations you create.</li>
+        <li>Images you upload for recipes, stored locally on your device and in Firebase Storage when signed in.</li>
+    </ul>
+
+    <p><strong>Guest Usage</strong><br>
+    If you use the app without an account, all recipe and ingredient data is stored locally on your device only and is never transmitted. However, the app initializes RevenueCat at launch for subscription infrastructure purposes — no personal data is transmitted in this process. APNs registration also occurs at launch as part of phone number authentication infrastructure.</p>
+
+    <p><strong>Automatically Collected Data</strong><br>
+    We use Firebase Crashlytics to collect crash reports in production builds only. Crash reports may include your device model, iOS version, app version, and a stack trace of the crash. Crash reports do not include your name, phone number, recipes, or any personal content. We do not collect analytics or usage telemetry, and we do not use advertising SDKs. Your device registers for push notifications solely to support phone number verification — we do not send marketing or promotional notifications.</p>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+        <li><strong>To provide the app:</strong> Your recipes, ingredients, and images are stored and synced so you can access them across devices when signed in.</li>
+        <li><strong>Phone verification:</strong> Your phone number is used only to verify your identity during sign-in via SMS. It is not used for any other communication.</li>
+        <li><strong>Household features:</strong> Your display name is visible to other members of households you join or create. Recipes and ingredients you share to a household are visible to all current members.</li>
+        <li><strong>Subscription management:</strong> We use RevenueCat to manage your subscription status and entitlements. See Section 3 for details on what data is shared with RevenueCat.</li>
+        <li><strong>To improve the app:</strong> We do not collect usage analytics. Improvement is based on direct user feedback only.</li>
+    </ul>
+
+    <h2>3. Data Sharing</h2>
+    <ul>
+        <li><strong>Firebase (Google):</strong> We use Firebase Authentication, Firestore, Firebase Storage, and Firebase Crashlytics — all provided by Google — to store and sync your data securely and to collect crash reports for improving app stability. Crash data collected by Firebase Crashlytics includes device model, iOS version, app version, and crash stack traces; it does not include your name, phone number, recipes, or personal content. Crash collection is enabled in production builds only. Your data is transmitted to and stored on Google's infrastructure subject to Google's privacy terms. You can review Firebase's privacy practices at <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>. You can request deletion of crash data by deleting your account within the app or by contacting us.</li>
+        <li><strong>RevenueCat:</strong> We use RevenueCat to manage subscription status and entitlements. When you initiate a purchase, your anonymous app user ID and Apple purchase receipt are shared with RevenueCat. RevenueCat does not receive your name, phone number, or personal contact information. Apple processes all payment transactions — neither TailTalk LLC nor RevenueCat has access to your payment card details. You can review RevenueCat's privacy policy at <a href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy</a>.</li>
+        <li><strong>Household members:</strong> Recipes and ingredients you explicitly share to a household are visible to all current members of that household. Household recipes and ingredients are stored in Firebase Firestore and are accessible to all current members of the household. When you join a household, you can view and contribute to all shared recipes and ingredients.</li>
+        <li><strong>Apple:</strong> If you sign in with Apple, your credential is processed by Apple and Firebase. We do not receive or store your Apple email address unless you choose to share it.</li>
+        <li><strong>No data sales:</strong> We do not sell, rent, or trade your personal data to any third party.</li>
+        <li><strong>Legal requirements:</strong> We may disclose information if required by law or valid legal process.</li>
+    </ul>
+
+    <h2>4. Data Security</h2>
+    <p>We use commercially reasonable measures to protect your information. However, no method of digital storage or data transmission is 100% secure, and we cannot guarantee absolute security.</p>
+
+    <h2>5. Retention of Data</h2>
+    <p>Your data is retained as long as your account is active. If you delete your account within the app, we will delete your personal Firestore data and associated images from Firebase Storage. Your Firebase Authentication record is also permanently deleted.</p>
+    <p>Note: If you are the creator of a household at the time of account deletion, that household and all its data will be dissolved. If you are a member of a household, you will be removed from it — the household and its shared content will remain accessible to other members.</p>
+    <p>Local data on your device is deleted upon sign-out or account deletion.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>My Kitchen is not directed to children under the age of 13 (or the applicable age of digital consent). We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us immediately.</p>
+
+    <h2>7. Your Rights and Choices</h2>
+    <ul>
+        <li><strong>Access and update:</strong> You can update your display name within the app at any time.</li>
+        <li><strong>Delete account:</strong> You can permanently delete your account directly within the app in the Profile tab. This will delete your authentication record, all personal recipes and ingredients stored in the cloud, and all associated images. This action is irreversible.</li>
+        <li><strong>Guest usage:</strong> You may use the app without an account at any time. Guest data is stored only on your device.</li>
+        <li><strong>Data portability:</strong> We do not currently provide data export. You can view all your data within the app at any time.</li>
+    </ul>
+
+    <h2>8. Permissions We Request</h2>
+    <ul>
+        <li><strong>Photo Library:</strong> Used only to let you select images for your recipes. We do not access any photos beyond what you explicitly select.</li>
+        <li><strong>Camera:</strong> Used only to let you take photos for your recipes. We do not access your camera at any other time.</li>
+        <li><strong>Push Notifications:</strong> Used exclusively to support phone number verification during sign-in. We do not send marketing, promotional, or any other push notifications.</li>
+    </ul>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will post the new policy and update the "Effective Date" above. Your continued use of My Kitchen after we post any changes indicates your acceptance of those changes.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+    <ul>
+        <li>Email: <a href="mailto:mykitchen@tailtalkapp.com">mykitchen@tailtalkapp.com</a></li>
+        <li>Address: 9305 Corporate Blvd, Rockville, Maryland, 20850</li>
+    </ul>
+
+    <div class="footer">
+        <p>© 2026 TailTalk LLC. All rights reserved.</p>
+        <p style="margin-top:8px;"><a href="terms.html">Terms of Service</a></p>
+    </div>
+
+</body>
+</html>
